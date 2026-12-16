@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlbumWall</string>
+
+    <string name="tab_now">Now Playing</string>
+    <string name="tab_lyrics">Lyrics</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="nothing_title">Play a song on Spotify</string>
+    <string name="nothing_sub">Its album art will show up here</string>
+    <string name="playing_on">Playing on %1$s</string>
+    <string name="paused_on">Paused on %1$s</string>
+    <string name="sample_title">Song Title</string>
+    <string name="sample_artist">Artist</string>
+
+    <string name="access_title">Notification access needed</string>
+    <string name="access_body">AlbumWall reads the song that is playing from your music app. Only the song title and artist are sent online, and only when you look up lyrics.</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="style_title">Wallpaper style</string>
+    <string name="style_blur">Blur</string>
+    <string name="style_cover">Cover</string>
+    <string name="style_cd">CD</string>
+    <string name="style_square">Square</string>
+    <string name="style_card">Card</string>
+    <string name="style_glass">Glass</string>
+
+    <string name="apply_to">Apply to</string>
+    <string name="target_home">Home</string>
+    <string name="target_lock">Lock</string>
+    <string name="target_both">Both</string>
+    <string name="apply_now">Apply now</string>
+    <string name="applied">Wallpaper updated</string>
+    <string name="apply_failed">Could not set the wallpaper</string>
+    <string name="no_art">No album art yet. Play a song first.</string>
+    <string name="auto_change">Change automatically with music</string>
+
+    <string name="lyrics_loading">Looking for lyrics…</string>
+    <string name="lyrics_none">No lyrics found for this song</string>
+    <string name="lyrics_idle">Play a song to see its lyrics</string>
+    <string name="show_translation">Show translation</string>
+    <string name="translate_to">Translate to</string>
+    <string name="translating">Translating…</string>
+    <string name="translate_failed">Translation is not available right now</string>
+
+    <string name="history_empty">No wallpapers yet</string>
+    <string name="action_set">Set as wallpaper</string>
+    <string name="action_save">Save to Photos</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="saved">Saved</string>
+
+    <string name="settings_wallpaper">Wallpaper</string>
+    <string name="restore_title">Restore wallpaper</string>
+    <string name="restore_now">As soon as music stops</string>
+    <string name="restore_min">After %1$d min</string>
+    <string name="restore_never">Never</string>
+    <string name="restore_image">Restore image</string>
+    <string name="restore_image_set">Chosen</string>
+    <string name="restore_image_none">Not set</string>
+    <string name="restore_footer">Pick the image to return to when the music stops.</string>
+    <string name="music_apps">Music apps</string>
+    <string name="music_apps_footer">Only the selected apps can change your wallpaper.</string>
+    <string name="translation_section">Translation</string>
+    <string name="access_row">Notification access</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+</resources>

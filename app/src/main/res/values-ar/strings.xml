@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlbumWall</string>
+
+    <string name="tab_now">يعمل الآن</string>
+    <string name="tab_lyrics">الكلمات</string>
+    <string name="tab_history">السجل</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="nothing_title">شغّل أغنية على سبوتيفاي</string>
+    <string name="nothing_sub">سيظهر غلاف الألبوم هنا</string>
+    <string name="playing_on">يعمل على %1$s</string>
+    <string name="paused_on">متوقف على %1$s</string>
+    <string name="sample_title">اسم الأغنية</string>
+    <string name="sample_artist">الفنان</string>
+
+    <string name="access_title">مطلوب إذن الوصول للإشعارات</string>
+    <string name="access_body">يقرأ التطبيق الأغنية الجارية من تطبيق الموسيقى. لا يُرسل عبر الإنترنت سوى اسم الأغنية والفنان، وفقط عند البحث عن الكلمات.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <string name="style_title">شكل الخلفية</string>
+    <string name="style_blur">ضبابي</string>
+    <string name="style_cover">غلاف</string>
+    <string name="style_cd">أسطوانة</string>
+    <string name="style_square">مربع</string>
+    <string name="style_card">بطاقة</string>
+    <string name="style_glass">زجاجي</string>
+
+    <string name="apply_to">تطبيق على</string>
+    <string name="target_home">الرئيسية</string>
+    <string name="target_lock">القفل</string>
+    <string name="target_both">الاثنين</string>
+    <string name="apply_now">تطبيق الآن</string>
+    <string name="applied">تم تحديث الخلفية</string>
+    <string name="apply_failed">تعذر تعيين الخلفية</string>
+    <string name="no_art">لا يوجد غلاف ألبوم بعد. شغّل أغنية أولًا.</string>
+    <string name="auto_change">تغيير تلقائي مع الموسيقى</string>
+
+    <string name="lyrics_loading">جارٍ البحث عن الكلمات…</string>
+    <string name="lyrics_none">لم يتم العثور على كلمات لهذه الأغنية</string>
+    <string name="lyrics_idle">شغّل أغنية لعرض كلماتها</string>
+    <string name="show_translation">إظهار الترجمة</string>
+    <string name="translate_to">الترجمة إلى</string>
+    <string name="translating">جارٍ الترجمة…</string>
+    <string name="translate_failed">الترجمة غير متاحة حاليًا</string>
+
+    <string name="history_empty">لا توجد خلفيات بعد</string>
+    <string name="action_set">تعيين كخلفية</string>
+    <string name="action_save">حفظ في الصور</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_delete">حذف</string>
+    <string name="saved">تم الحفظ</string>
+
+    <string name="settings_wallpaper">الخلفية</string>
+    <string name="restore_title">استعادة الخلفية</string>
+    <string name="restore_now">فور توقف الموسيقى</string>
+    <string name="restore_min">بعد %1$d دقيقة</string>
+    <string name="restore_never">أبدًا</string>
+    <string name="restore_image">صورة الاستعادة</string>
+    <string name="restore_image_set">تم الاختيار</string>
+    <string name="restore_image_none">غير محددة</string>
+    <string name="restore_footer">اختر الصورة التي ترجع إليها الخلفية عند توقف الموسيقى.</string>
+    <string name="music_apps">تطبيقات الموسيقى</string>
+    <string name="music_apps_footer">التطبيقات المحددة فقط يمكنها تغيير خلفيتك.</string>
+    <string name="translation_section">الترجمة</string>
+    <string name="access_row">الوصول للإشعارات</string>
+    <string name="on">مفعل</string>
+    <string name="off">غير مفعل</string>
+    <string name="about">حول</string>
+    <string name="version">الإصدار</string>
+</resources>
